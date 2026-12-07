@@ -42,11 +42,11 @@ export const projects: Project[] = [
 		logo: '/frame/assets/frame-mark.webp',
 		screenshots: [
 			{
-				src: '/frame/assets/home-overview.webp',
-				alt: 'Frame Home with continuing movies and episodes, recent additions, and local library status',
-				caption: 'Frame Home — continuing movies and series alongside recent additions',
-				width: 3104,
-				height: 1846,
+				src: '/frame/assets/home-overview.webp?v=20261207',
+				alt: 'Frame Home with Continue Watching, Watch Next, and series artwork',
+				caption: 'Frame Home — Continue Watching, Watch Next, and series artwork',
+				width: 1920,
+				height: 976,
 			},
 		],
 	},
