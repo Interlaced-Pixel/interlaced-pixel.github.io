@@ -8,7 +8,7 @@ const latestPosts = (await getCollection('blog'))
 	.slice(0, 2);
 ---
 
-<Layout title="Custom Software Development — Interlaced Pixel" description="Custom software development for complex, real-world problems. Applications, systems software, and developer tools built with care.">
+<Layout title="Custom Software Development — Interlaced Pixel" description="Independent software studio and home of Frame, the local media library and player for Mac. We also build custom applications, systems, and developer tools.">
 	<section class="home-hero">
 		<div class="hero-grid" aria-hidden="true"></div>
 		<div class="container hero-layout">
@@ -17,18 +17,16 @@ const latestPosts = (await getCollection('blog'))
 				<h1>Custom software<br><em>built to work.</em></h1>
 				<p class="hero-lede">We design and build dependable software for teams with demanding technical problems—from polished applications to systems and developer tools.</p>
 				<div class="button-row">
-					<a href="/contact" class="button primary">Discuss a project <span aria-hidden="true">→</span></a>
-					<a href="/services" class="button secondary">Explore services</a>
+					<a href="/frame/get.html" class="button primary">Get Frame for Mac <span aria-hidden="true">→</span></a>
+					<a href="/contact" class="button secondary">Discuss a project</a>
 				</div>
 			</div>
-			<aside class="capability-panel reveal" aria-label="Software development capabilities">
-				<p class="panel-label">Software, from problem to delivery</p>
-				<ul>
-					<li><span>01</span><div><strong>Applications</strong><small>Useful interfaces and product features</small></div></li>
-					<li><span>02</span><div><strong>Systems software</strong><small>Networking, performance, reliability</small></div></li>
-					<li><span>03</span><div><strong>Developer tools</strong><small>Focused tools that fit your workflow</small></div></li>
-				</ul>
-				<a class="panel-link" href="/services">See how we can help <span aria-hidden="true">↗</span></a>
+			<aside class="capability-panel frame-spotlight" aria-labelledby="frame-spotlight-title">
+				<p class="panel-label">Featured app · macOS</p>
+				<h2 id="frame-spotlight-title">Frame</h2>
+				<p>Turn your video folders into a library you can browse and play. No media server required.</p>
+				<img src="/frame/assets/home-overview.webp" alt="Frame’s Mac library with movie and series artwork, recently added titles, and Continue Watching" width="3104" height="1846" fetchpriority="high">
+				<a class="panel-link" href="/frame/">See how Frame works <span aria-hidden="true">↗</span></a>
 			</aside>
 		</div>
 		<div class="hero-strip" aria-label="Areas of practice">
@@ -137,3 +135,12 @@ const latestPosts = (await getCollection('blog'))
 		</div>
 	</section>
 </Layout>
+
+
+<style>
+	.frame-spotlight { min-width: 0; }
+	.frame-spotlight h2 { margin: 8px 0 0; font-size: clamp(32px, 4vw, 52px); line-height: 1; letter-spacing: -.045em; }
+	.frame-spotlight p:not(.panel-label) { margin: 12px 0 18px; color: var(--ink-soft); }
+	.frame-spotlight img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; }
+	.frame-spotlight .panel-link { margin-top: 16px; }
+</style>
